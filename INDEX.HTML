@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bonsai Micrometer: Terrace Marble Arcade</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="game-wrapper">
+  <header>
+    <div class="title-area">
+      <h1>BONSAI MICROMETER: TERRACE ARCADE</h1>
+      <p id="level-subtitle">Level 1: Guided Starter Terrace</p>
+    </div>
+
+    <div class="hud-stats">
+      <div class="level-btns">
+        <button id="btn-lvl-1" class="active" onclick="selectLevel(1)">Lvl 1</button>
+        <button id="btn-lvl-2" onclick="selectLevel(2)">Lvl 2</button>
+        <button id="btn-lvl-3" onclick="selectLevel(3)">Lvl 3</button>
+      </div>
+      <div class="badge" id="goal-status">Marbles: 0 / 1</div>
+      <div class="badge" id="integrity-status">Integrity: 100%</div>
+      <button onclick="resetCurrentLevel()">↻ Reset</button>
+    </div>
+  </header>
+
+  <div id="canvas-container">
+    <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+    <div id="overlay">
+      <h2 id="overlay-title">Level 1: Guided Starter Stage</h2>
+      <p id="overlay-desc">
+        Use your Mouse Wheel or Drag the Brass Micrometer Thimble (or press Q/E, A/D, Z/C) to align the narrow bridge with the bonsai terraces. Guide the rolling marble safely to the golden Zen Basin!
+      </p>
+      <button class="primary-btn" id="overlay-btn" onclick="startGame()">Start Calibration</button>
+    </div>
+  </div>
+
+  <div id="controls-bar">
+    <div>
+      <strong>Controls:</strong> Drag Brass Thimbles / Scroll Wheel on Thimble | Keys: <b>Q/E</b> (Node 1), <b>A/D</b> (Node 2), <b>Z/C</b> (Node 3)
+    </div>
+    <div class="legend">
+      <span><i class="dot" style="background:#2dd4bf"></i>Cyan: Safe</span>
+      <span><i class="dot" style="background:#f59e0b"></i>Amber: Caution (Slow)</span>
+      <span><i class="dot" style="background:#ef4444"></i>Red: Blocked</span>
+    </div>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
